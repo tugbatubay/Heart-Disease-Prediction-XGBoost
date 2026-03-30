@@ -16,10 +16,10 @@ The model achieves exceptional results, proving its reliability:
 *(Note: Ensure your .png files are uploaded to the repository for these to appear)*
 
 * **Confusion Matrix:** Shows exactly how many cases the model predicted correctly versus incorrectly.
-![Confusion Matrix](confusion_matrix.png)
+
 
 * **Feature Importance:** Displays which health factors (age, cholesterol, etc.) were most influential in the model's prediction.
-![Feature Importance](feature_importance.png)
+
 
 ### How to Run
 1. Install the required libraries: 
